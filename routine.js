@@ -44,7 +44,7 @@
       completed: {},
       notified: {},
       desktopReminders: false,
-      theme: 'light',
+      theme: 'dark',
       example: withExample,
     };
   }
@@ -319,7 +319,7 @@
     state.budgets = [...raw.budgets];
     state.defaultBudget = raw.defaultBudget;
     state.desktopReminders = raw.desktopReminders === true;
-    if (raw.theme === 'dark') state.theme = 'dark';
+    if (raw.theme === 'light') state.theme = 'light';
     state.example = raw.example === true;
     if (raw.version === 1 && state.example) {
       for (const sample of newState().tasks.filter((task) => task.energy === 0)) {
